@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.abysssky.nomendubiumaddon.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "nd_abyss_sky.refmap.json",
+  "mixins": [
+    "ChimeraEntityMixin",
+    "SkeletonPartEntityMixin",
+    "FossilCategoryMixin"
+  ],
+  "client": [
+    "ChimeraRendererMixin",
+    "SkeletonPartRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

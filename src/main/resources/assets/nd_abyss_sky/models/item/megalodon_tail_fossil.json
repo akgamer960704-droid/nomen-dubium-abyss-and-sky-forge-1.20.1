@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "nd_abyss_sky:item/megalodon_tail_fossil"
+  }
+}
